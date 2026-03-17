@@ -1,0 +1,8 @@
+{
+  "name": "NeerShuddh – AI-Powered Groundwater Safety System",
+  "description": "A futuristic groundwater safety platform for India, enabling volunteers and ASHA workers to monitor, analyze, and alert communities about water contamination using AI.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ]
+}
